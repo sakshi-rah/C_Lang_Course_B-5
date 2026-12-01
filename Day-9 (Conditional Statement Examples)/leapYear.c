@@ -33,7 +33,7 @@ int main()
     // Finding Vowels and Consonant (Vowels = a e i o u)
     char ch;
     printf("Enter any Character: ");
-    scanf("%c", &ch);
+    scanf(" %c", &ch);
     
     if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' || ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U')
     {
