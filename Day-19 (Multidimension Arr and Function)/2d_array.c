@@ -48,35 +48,16 @@ int main(){
 }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-// // Declare and initialize a 3D array (2 layers, 3 rows, 2 columns)
-//     int arr[2][3][2] = {
-//         { // Layer 0
-//             {1, 2},
-//             {3, 4},
-//             {5, 6}
-//         },
-//         { // Layer 1
-//             {7, 8},
-//             {9, 10},
-//             {11, 12}
-//         }
-//     };
+// Declare and initialize a 3D array (2 layers, 3 rows, 2 columns)
+    int arr[2][3][2] = {
+        { // Layer 0
+            {1, 2},
+            {3, 4},
+            {5, 6}
+        },
+        { // Layer 1
+            {7, 8},
+            {9, 10},
+            {11, 12}
+        }
+    };
